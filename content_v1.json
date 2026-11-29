@@ -1,0 +1,17 @@
+{
+  "movies": ["Sholay", "3 Idiots", "Lagaan", "Jawan", "Pathaan", "Stree 2"],
+  "pictionary": ["Diya", "Rangoli", "Kite", "Firecracker", "Sweets box"],
+  "imposter": [["Festivals", "Diwali", "Dussehra"], ["Sweets", "Kaju Katli", "Barfi"]],
+  "bollywood": [
+    {"q": "Who played Rancho in 3 Idiots?", "o": ["Aamir Khan", "R. Madhavan", "Sharman Joshi", "Boman Irani"], "a": 0}
+  ],
+  "mindmatch": [
+    {"q": "Best Diwali activity?", "o": ["Crackers", "Rangoli", "Sweets", "Card games"]}
+  ],
+  "mostlikely": ["burst the loudest cracker", "eat the most sweets this Diwali"],
+  "truth_family": ["What is your favourite Diwali memory?"],
+  "dare_family": ["Do a 20-second Diwali dance!"],
+  "truth_friends": ["Who was your first crush?"],
+  "dare_friends": ["Send a Diwali wish to the 3rd person in your chats."],
+  "oddpairs": [["🪔", "🕯️"], ["🎆", "🎇"]]
+}
