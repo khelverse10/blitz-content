@@ -1,6 +1,6 @@
 {
   "content_version": 1,
-  "content_url": "https://YOUR-GITHUB-NAME.github.io/blitz-content/content_v1.json",
+  "content_url": "https://khelverse10.github.io/blitz-content/content_v1.json",
   "min_app_version": "1.0.0",
   "games_enabled": ["raja", "imposter", "mafia", "charades", "pictionary", "antakshari", "tambola", "bollywood", "mindmatch", "ngc", "mostlikely", "truthdare", "math", "oddone"],
   "announcement": "🪔 Diwali special pack is live!"
